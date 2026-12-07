@@ -1,8 +1,9 @@
-# tiny-checkers (make.fun)
+# The strongest checkers engine in 4 KB of Python
 
-English draughts engine for https://make.fun/bounty/tiny-checkers-01-run-20261201
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/pppyx-hub/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/pppyx-hub/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 
-- `main.py` — contest entry (≤4096 bytes, zlib-packed)
-- `engine_src.py` — readable source used to build `main.py`
+This is an entry for the make.fun bounty [The strongest checkers engine in 4 KB of Python, 1 December 2026](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
-MIT licensed. Python 3.13 stdlib only at runtime.
+`main.py` is a 4 KB English draughts engine in stdlib Python 3.13.
